@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Compatibility Analyzer</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  background: rgba(0,0,0,0.6);
+  padding: 40px;
+  border-radius: 20px;
+  width: 360px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+select, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+}
+
+select {
+  background: #111;
+  color: white;
+}
+
+button {
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>AI Compatibility Analyzer</h1>
+  <p>Subject detected: <strong>Nada</strong><br>Processing emotional data…</p>
+
+  <select id="q1">
+    <option>When you see me, you feel…</option>
+    <option>Safe 😌</option>
+    <option>Happy ❤️</option>
+    <option>Both, obviously</option>
+  </select>
+
+  <select id="q2">
+    <option>Coffee or Tea?</option>
+    <option>Coffee ☕</option>
+    <option>Tea 🍵</option>
+    <option>Whatever you’re having</option>
+  </select>
+
+  <select id="q3">
+    <option>Choose a word that fits us</option>
+    <option>Chaos 😈</option>
+    <option>Comfort 💕</option>
+    <option>Forever 💍</option>
+  </select>
+
+  <button onclick="analyze()">Analyze Compatibility</button>
+</div>
+
+<script>
+function analyze() {
+  window.location.href = "analyzing.html";
+}
+</script>
+
+</body>
+</html>

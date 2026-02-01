@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Analyzing…</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: monospace;
+  color: #00ffcc;
+}
+
+.box {
+  text-align: center;
+}
+
+.bar {
+  width: 300px;
+  height: 10px;
+  background: #222;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #00ffcc;
+  animation: load 4s forwards;
+}
+
+@keyframes load {
+  to { width: 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <p>Analyzing emotional compatibility…</p>
+  <p>Cross-referencing memories…</p>
+  <p>Predicting future outcomes…</p>
+
+  <div class="bar">
+    <div class="progress"></div>
+  </div>
+</div>
+
+<script>
+setTimeout(() => {
+  window.location.href = "result.html";
+}, 4200);
+</script>
+
+</body>
+</html>
